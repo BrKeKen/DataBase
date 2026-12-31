@@ -15,11 +15,34 @@ cursor.execute(
         """
 )
 
+
 conn.commit()
 
-root = tk.Tk () #window creation
+root = tk.Tk() #window creation
 root.geometry("500x400")
 root.title("My Registration")
 
+register_frame = tk.Frame(root)
+register_frame.pack()
+
+nameLabel = tk.Label(register_frame,text = "name")
+nameLabel.pack()
+
+nameEntry = tk.Entry(register_frame)
+nameEntry.pack()
+
+ageLabel = tk.Label(register_frame,text = "age")
+ageLabel.pack()
+
+ageEntry = tk.Entry(register_frame)
+ageEntry.pack()
+
+passwordLabel= tk.Label(register_frame, text ="password")
+passwordLabel.pack()
+
+passwordEntry = tk.Entry(register_frame)
+passwordEntry.pack()
+
+register_frame.pack()
 conn.close()
 root.mainloop()
